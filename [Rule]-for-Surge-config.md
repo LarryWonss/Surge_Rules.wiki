@@ -1,4 +1,4 @@
-[Rule]
+`[Rule]
 RULE-SET,https://raw.githubusercontent.com/LarryWonss/Surge_Rules/main/LocalAreaNetwork.list,🏠 本地直连
 RULE-SET,https://raw.githubusercontent.com/LarryWonss/Surge_Rules/main/UnBan.list,🎯 不应屏蔽
 RULE-SET,https://raw.githubusercontent.com/LarryWonss/Surge_Rules/main/BanAD.list,🈲 广告拦截
@@ -24,3 +24,4 @@ RULE-SET,https://raw.githubusercontent.com/LarryWonss/Surge_Rules/main/ChinaComp
 RULE-SET,https://raw.githubusercontent.com/LarryWonss/Surge_Rules/main/Download.list,🎯 下载平台
 GEOIP,CN,🎯 全球直连
 FINAL,🐟 漏网之鱼
+`
